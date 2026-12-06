@@ -20,7 +20,7 @@ try:
 except ImportError:
     from database import (
         get_db, RosterUser, AuthSession, CourseClass,
-        ExamItem, Enrollment, Submission, hash_password, verify_password
+        ExamItem, Enrollment, Submission, ScannerReview, hash_password, verify_password
     )
     from omr_engine import grade_sheet_opencv
     from scanner_batch import (
